@@ -1,0 +1,127 @@
+/* ===== Grundlayout ===== */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #f2f2f2; /* Helles Grau für nicht-dunkles Design */
+  color: #fff;
+}
+
+/* ===== Overlay-Menü ===== */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: -250px; /* versteckt standardmäßig */
+  width: 250px;
+  height: 100%;
+  background: #2f2f2f; /* Anthrazit */
+  box-shadow: 2px 0 10px rgba(0,0,0,0.3);
+  transition: left 0.3s ease;
+  padding-top: 60px;
+  z-index: 1000;
+}
+
+.menu-overlay a {
+  display: block;
+  padding: 15px 25px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.menu-overlay a:hover {
+  background: #444;
+}
+
+/* ===== Menü Button ===== */
+.menu-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 1001;
+  color: #2f2f2f;
+  background: #fff;
+  padding: 5px 10px;
+  border-radius: 6px;
+  box-shadow: 1px 1px 6px rgba(0,0,0,0.2);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.menu-btn:hover {
+  background: #ddd;
+  transform: scale(1.1);
+}
+
+/* ===== Hauptinhalt ===== */
+.content {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.content h1 {
+  color: #2f2f2f;
+  font-size: 2.5em;
+  margin-bottom: 40px;
+}
+
+/* ===== Buttons ===== */
+.button {
+  display: inline-block;
+  padding: 15px 30px;
+  background: #2f2f2f;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.2s, transform 0.2s;
+  margin: 10px;
+}
+
+.button:hover {
+  background: #444;
+  transform: scale(1.05);
+}
+
+/* ===== Server Info Box ===== */
+.server-info {
+  background: #3a3a3a;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+  max-width: 500px;
+  text-align: left;
+  box-shadow: 2px 2px 15px rgba(0,0,0,0.1);
+}
+
+.server-info h2 {
+  margin-top: 0;
+  color: #fff;
+}
+
+.server-info p {
+  margin: 5px 0;
+  color: #ddd;
+}
+
+/* ===== Responsiveness ===== */
+@media (max-width: 600px) {
+  .menu-overlay {
+    width: 200px;
+    padding-top: 50px;
+  }
+
+  .menu-btn {
+    font-size: 24px;
+    padding: 5px 8px;
+  }
+
+  .content h1 {
+    font-size: 2em;
+  }
+
+  .button {
+    padding: 12px 25px;
+  }
+}
